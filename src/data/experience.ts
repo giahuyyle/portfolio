@@ -15,7 +15,7 @@ export const experienceItems: ExperienceItem[] = [
         id: "stust",
         company: "Southern Taiwan University of Science and Technology (TEEP)",
         role: "Embedded Software Research Assistant",
-        dates: "Jul 2026 - Present",
+        dates: "Jul 2026 - Nov 2026",
         location: "Tainan, Taiwan",
         logoLabel: "STUST",
         achievements: [
