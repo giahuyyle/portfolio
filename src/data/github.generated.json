@@ -1,9 +1,9 @@
 {
-    "syncedAt": "2026-12-31T17:55:11.788Z",
+    "syncedAt": "2027-01-01T18:13:59.061Z",
     "build": {
         "repository": "giahuyyle/portfolio",
-        "sha": "7f06b04ebe50b30b773c661431ee29fdd0abb2a9",
-        "shortSha": "7f06b04"
+        "sha": "5966ed09ed594fa08706698afbb87ee1c600091d",
+        "shortSha": "5966ed0"
     },
     "projects": {
         "giahuyyle/fpl": {
@@ -127,13 +127,13 @@
             "contributors": [
                 {
                     "avatarUrl": "https://avatars.githubusercontent.com/in/15368?v=4",
-                    "contributions": 217,
+                    "contributions": 218,
                     "login": "github-actions[bot]",
                     "url": "https://github.com/apps/github-actions"
                 },
                 {
                     "avatarUrl": "https://avatars.githubusercontent.com/u/169901081?v=4",
-                    "contributions": 43,
+                    "contributions": 44,
                     "login": "giahuyyle",
                     "url": "https://github.com/giahuyyle"
                 }
@@ -144,7 +144,7 @@
             "language": "TypeScript",
             "openIssues": 0,
             "owner": "giahuyyle",
-            "pushedAt": "2026-12-30T21:35:35Z",
+            "pushedAt": "2027-01-01T05:01:09Z",
             "repo": "portfolio",
             "stars": 0,
             "topics": [],
@@ -180,6 +180,16 @@
         }
     },
     "recentCommits": [
+        {
+            "additions": 1,
+            "committedAt": "2027-01-01T05:01:02Z",
+            "deletions": 1,
+            "message": "chore: update exp",
+            "project": "Portfolio",
+            "repo": "portfolio",
+            "sha": "5966ed09ed594fa08706698afbb87ee1c600091d",
+            "url": "https://github.com/giahuyyle/portfolio/commit/5966ed09ed594fa08706698afbb87ee1c600091d"
+        },
         {
             "additions": 677,
             "committedAt": "2026-10-03T17:43:15Z",
@@ -219,16 +229,6 @@
             "repo": "job-pulse",
             "sha": "7a93d24a4048641ecdc0d644ac5f8c07b10bcee3",
             "url": "https://github.com/giahuyyle/job-pulse/commit/7a93d24a4048641ecdc0d644ac5f8c07b10bcee3"
-        },
-        {
-            "additions": 143,
-            "committedAt": "2026-09-28T11:25:44Z",
-            "deletions": 0,
-            "message": "docs(email): document digest behavior and Resend rollout",
-            "project": "Job Pulse",
-            "repo": "job-pulse",
-            "sha": "875e62099e8242b3c7f3a8bc26803b12dc54cfed",
-            "url": "https://github.com/giahuyyle/job-pulse/commit/875e62099e8242b3c7f3a8bc26803b12dc54cfed"
         }
     ]
 }
